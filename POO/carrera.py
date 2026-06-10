@@ -1,4 +1,4 @@
-import Personaje
+from personaje import Personaje
 personajes = []
 menu = '''
 1. Ingresar participantes
@@ -7,7 +7,7 @@ menu = '''
 '''
 while True:
     print(menu)
-    opcion = input("Seleccioná una opción: ")
+    opcion = int(input("Seleccioná una opción: "))
     if opcion == 1:
         nombre = input("Ingresá el nombre del personaje: ")
         altura = int(input("Ingresá la altura del personaje: "))
